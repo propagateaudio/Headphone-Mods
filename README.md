@@ -8,7 +8,7 @@ A 3D-printable adapter ring for fitting different ear pads to the Grell OAE1 and
 
 ## Download
 
-[OEA1PA_Pad_Adapter_110mm_R3.stl](OEA1PA_Pad_Adapter_110mm_R3.stl)
+[OAE1PA_Pad_Adapter_110mm_R3.stl](OAE1PA_Pad_Adapter_110mm_R3.stl)
 
 | | |
 |---|---|
